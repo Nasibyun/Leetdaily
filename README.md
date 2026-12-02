@@ -48,6 +48,7 @@ Each problem includes:
 | [0322-coin-change](https://github.com/Nasibyun/Leetdaily/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/Nasibyun/Leetdaily/tree/master/0410-split-array-largest-sum) |
 | [0904-fruit-into-baskets](https://github.com/Nasibyun/Leetdaily/tree/master/0904-fruit-into-baskets) |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nasibyun/Leetdaily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nasibyun/Leetdaily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Nasibyun/Leetdaily/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -64,6 +65,7 @@ Each problem includes:
 | ------- |
 | [0268-missing-number](https://github.com/Nasibyun/Leetdaily/tree/master/0268-missing-number) |
 | [0904-fruit-into-baskets](https://github.com/Nasibyun/Leetdaily/tree/master/0904-fruit-into-baskets) |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/Nasibyun/Leetdaily/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nasibyun/Leetdaily/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sliding Window
@@ -115,6 +117,7 @@ Each problem includes:
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Nasibyun/Leetdaily/tree/master/0268-missing-number) |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nasibyun/Leetdaily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nasibyun/Leetdaily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nasibyun/Leetdaily/tree/master/2747-count-zero-request-servers) |
@@ -160,6 +163,7 @@ Each problem includes:
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Nasibyun/Leetdaily/tree/master/0322-coin-change) |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -173,9 +177,18 @@ Each problem includes:
 | ------- |
 | [0072-edit-distance](https://github.com/Nasibyun/Leetdaily/tree/master/0072-edit-distance) |
 | [1143-longest-common-subsequence](https://github.com/Nasibyun/Leetdaily/tree/master/1143-longest-common-subsequence) |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nasibyun/Leetdaily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Longest Common Subsequence
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Nasibyun/Leetdaily/tree/master/1143-longest-common-subsequence) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
