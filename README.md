@@ -48,6 +48,7 @@ Each problem includes:
 | [0268-missing-number](https://github.com/Nasibyun/Leetdaily/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/Nasibyun/Leetdaily/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/Nasibyun/Leetdaily/tree/master/0410-split-array-largest-sum) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Nasibyun/Leetdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/Nasibyun/Leetdaily/tree/master/0904-fruit-into-baskets) |
 | [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nasibyun/Leetdaily/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -65,6 +66,7 @@ Each problem includes:
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Nasibyun/Leetdaily/tree/master/0268-missing-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Nasibyun/Leetdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/Nasibyun/Leetdaily/tree/master/0904-fruit-into-baskets) |
 | [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/Nasibyun/Leetdaily/tree/master/2747-count-zero-request-servers) |
@@ -136,6 +138,7 @@ Each problem includes:
 | [0191-number-of-1-bits](https://github.com/Nasibyun/Leetdaily/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Nasibyun/Leetdaily/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Nasibyun/Leetdaily/tree/master/0268-missing-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Nasibyun/Leetdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Recursion
 |  |
 | ------- |
@@ -196,4 +199,8 @@ Each problem includes:
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Nasibyun/Leetdaily/tree/master/0039-combination-sum) |
+## Trie
+|  |
+| ------- |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Nasibyun/Leetdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 <!---LeetCode Topics End-->
