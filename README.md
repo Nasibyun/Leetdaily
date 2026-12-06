@@ -55,6 +55,7 @@ Each problem includes:
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nasibyun/Leetdaily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Nasibyun/Leetdaily/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Nasibyun/Leetdaily/tree/master/1882-process-tasks-using-servers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nasibyun/Leetdaily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nasibyun/Leetdaily/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Nasibyun/Leetdaily/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -191,6 +192,7 @@ Each problem includes:
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Nasibyun/Leetdaily/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -203,4 +205,20 @@ Each problem includes:
 |  |
 | ------- |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Nasibyun/Leetdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nasibyun/Leetdaily/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
